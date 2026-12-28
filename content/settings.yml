@@ -16,17 +16,17 @@ goatcounter: rannys
 hours:
   - fromDay: Mo
     toDay: Fr
-    closed: false
+    closed: true
     open: '08:00'
     close: '16:00'
   - fromDay: Sa
     toDay: ''
-    closed: false
+    closed: true
     open: '09:00'
     close: '14:00'
   - fromDay: Su
     toDay: ''
-    closed: false
+    closed: true
     open: '10:00'
     close: '14:00'
 press:
