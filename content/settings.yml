@@ -1,6 +1,6 @@
 url: https://rannys.co.uk/
 name: Ranny's
-description: Independent coffee shop on Hempshaw Lane, Stockport. Good coffee, proper cake, no nonsense.
+description: Independent coffee shop on Hempshaw Lane, Stockport. Good coffee, old school bakes and pastries
 priceRange: ££
 street: 407 Hempshaw Lane
 locality: Stockport
@@ -20,14 +20,9 @@ hours:
     open: '08:00'
     close: '16:00'
   - fromDay: Sa
-    toDay: ''
+    toDay: Su
     closed: true
     open: '09:00'
-    close: '14:00'
-  - fromDay: Su
-    toDay: ''
-    closed: true
-    open: '10:00'
     close: '14:00'
 press:
   - name: Manchester Evening News
