@@ -36,6 +36,9 @@ const HHMM = z.string().regex(/^([01]\d|2[0-3]):[0-5]\d$/, 'use 24-hour time, e.
 // build every time an editor leaves an optional link blank.
 const optionalUrl = z.preprocess((v) => (v === '' ? undefined : v), z.string().url().optional());
 
+// Same story for an optional photo: removing one in the editor leaves ''.
+const optionalImage = z.preprocess((v) => (v === '' ? undefined : v), image.optional());
+
 const settings = defineCollection({
   loader: single('content/settings.yml'),
   schema: z.object({
@@ -148,7 +151,7 @@ const events = defineCollection({
       when: z.string(),
       description: z.string(),
       soldOut: z.boolean().optional(),
-      poster: image.optional(),
+      poster: optionalImage,
       link: optionalUrl,
       linkText: z.string().optional(),
     })).default([]),
